@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Teste de Conhecimento - Mago da Cor",
+  "description": "Um quiz interativo sobre colorimetria capilar e técnicas de descoloração.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
